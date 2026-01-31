@@ -1,0 +1,15 @@
+[tool.poetry]
+name = "libertai-research-agent"
+version = "0.1.0"
+description = "A research assistant powered by LibertAI"
+authors = ["Shem <shem@openclaw.ai>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.10"
+libertai-agents = "^0.4.0"
+aiohttp = "^3.9.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
